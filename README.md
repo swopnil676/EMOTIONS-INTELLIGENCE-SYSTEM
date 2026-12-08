@@ -1,11 +1,5 @@
 # 🧠 Moodline — Emotion Intelligence System
 
-## 🖥️ Application Preview
-
-<p align="center">
-  <img src="assets/moodline-demo.png" alt="Moodline Emotion Intelligence System" width="100%">
-</p>
-
 <p align="center">
   <i>A glimpse of Moodline — AI-powered emotion detection and probability visualization.</i>
 </p>
@@ -18,6 +12,15 @@
   <a href="https://emotions-intelligence-system.onrender.com">🌐 Live Demo</a> •
   <a href="https://github.com/swopnil676/EMOTIONS-INTELLIGENCE-SYSTEM">📂 GitHub Repository</a>
 </p>
+
+---
+
+## 🖥️ Application Preview
+
+<p align="center">
+  <img src="assets/moodline-demo.png" alt="Moodline Emotion Intelligence System" width="100%">
+</p>
+
 
 ---
 
