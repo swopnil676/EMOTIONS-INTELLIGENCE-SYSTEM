@@ -1,5 +1,15 @@
 # 🧠 Moodline — Emotion Intelligence System
 
+## 🖥️ Application Preview
+
+<p align="center">
+  <img src="assets/moodline-demo.png" alt="Moodline Emotion Intelligence System" width="100%">
+</p>
+
+<p align="center">
+  <i>A glimpse of Moodline — AI-powered emotion detection and probability visualization.</i>
+</p>
+
 <p align="center">
   An AI-powered text emotion detection system built using Deep Learning and FastAPI.
 </p>
