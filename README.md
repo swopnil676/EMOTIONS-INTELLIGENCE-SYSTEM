@@ -20,7 +20,8 @@
     width="1092"
     height="901"
     alt="Moodline Emotion Intelligence System"
-    src="https://github.com/user-attachments/assets/f0132017-d0a1-4ced-939d-09c269839772"
+    src="https://github.com/user-attachments/assets/a52f112c-b642-470b-ac40-4f0d0d1a790d" />
+"
   />
 </p>
 
