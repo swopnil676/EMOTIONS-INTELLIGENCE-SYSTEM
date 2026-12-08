@@ -18,11 +18,9 @@
 ## 🖥️ Application Preview
 
 <p align="center">
-  <img src="assets/moodline-demo.png" alt="Moodline Emotion Intelligence System" width="100%">
+  <img src="<img width="1092" height="901" alt="moodline-demo" src="https://github.com/user-attachments/assets/f0132017-d0a1-4ced-939d-09c269839772" />
+" alt="Moodline Emotion Intelligence System" width="100%">
 </p>
-
-
----
 
 ## 🌐 Live Demo
 
