@@ -13,13 +13,15 @@
   <a href="https://github.com/swopnil676/EMOTIONS-INTELLIGENCE-SYSTEM">📂 GitHub Repository</a>
 </p>
 
----
-
 ## 🖥️ Application Preview
 
 <p align="center">
-  <img src="<img width="1092" height="901" alt="moodline-demo" src="https://github.com/user-attachments/assets/f0132017-d0a1-4ced-939d-09c269839772" />
-" alt="Moodline Emotion Intelligence System" width="100%">
+  <img
+    width="1092"
+    height="901"
+    alt="Moodline Emotion Intelligence System"
+    src="https://github.com/user-attachments/assets/f0132017-d0a1-4ced-939d-09c269839772"
+  />
 </p>
 
 ## 🌐 Live Demo
